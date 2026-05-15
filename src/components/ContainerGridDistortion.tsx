@@ -1,4 +1,3 @@
-import { arrayCards } from '@/utils/data';
 import GridDistortion from './GridDistortion';
 import { baseUrl } from '@/utils/functions';
 
